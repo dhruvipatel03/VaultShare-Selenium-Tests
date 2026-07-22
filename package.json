@@ -1,0 +1,37 @@
+{
+  "name": "vaultshare-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Selenium WebDriver functional test suite for VaultShare (frontend + backend).",
+  "scripts": {
+    "test": "mocha",
+    "test:headed": "cross-env SELENIUM_HEADLESS=false mocha",
+    "test:signup": "mocha src/specs/02-signup.spec.ts",
+    "test:signin": "mocha src/specs/03-signin.spec.ts",
+    "test:protected": "mocha src/specs/04-protected-routes.spec.ts",
+    "test:forgot-password": "mocha src/specs/05-forgot-password.spec.ts",
+    "test:dashboard": "mocha src/specs/06-dashboard-and-pages.spec.ts",
+    "test:upload": "mocha src/specs/07-file-upload.spec.ts",
+    "test:groups": "mocha src/specs/08-groups.spec.ts",
+    "test:2fa": "mocha src/specs/09-two-factor.spec.ts",
+    "test:logout": "mocha src/specs/10-logout.spec.ts"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.9",
+    "@types/node": "^22.9.0",
+    "chai": "^4.5.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "jsqr": "^1.4.0",
+    "mocha": "^10.7.3",
+    "pngjs": "^7.0.0",
+    "@types/pngjs": "^6.0.5",
+    "selenium-webdriver": "^4.27.0",
+    "@types/selenium-webdriver": "^4.35.6",
+    "speakeasy": "^2.0.0",
+    "@types/speakeasy": "^2.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
